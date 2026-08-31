@@ -18,6 +18,7 @@
 | RN-12｜白模预演转电影镜头 | [u/RealJamesOfficial](https://www.reddit.com/r/Seedance_AI/comments/1vbkfu1/used_seedance_25_to_turn_a_whitemodel_previs_into/)，2026-08-10 验证 | 原帖嵌入约 26 秒效果视频；作者称使用 Seedance 2.5，并清楚区分源视频负责镜头/几何/运动、参考图负责材质/光线/氛围的参考分工。 | 没有公开实际提交的 prompt、源视频或参考图，且未说明入口、seed、比例与生成次数；正文是工作流说明，不能当作已验证 prompt。 | 作者公开具体 prompt 及可授权的源视频/参考图，或给出两者与成片的一一对应后，再升级为案例。 |
 | RN-13｜GRWM 手持 DV Vlog | [u/Ill-Throat7937](https://www.reddit.com/r/Seedance_AI/comments/1vqlsza/seedance_25_prompt_tutorial_how_to_make_a/)，2026-08-24 验证 | 原帖嵌入效果视频；作者称在 Atlas Cloud 测试 Seedance 2.5，并公开 30 秒日常动作时间表和“手持瑕疵”思路。 | 正文各处标为 `prompt:` 的实际文本在当前公开页面缺失，只剩提纲；也未公开参考素材、seed、比例、生成次数。不能将时间表或教程建议当成实测 prompt。 | 作者在正文、可读取评论或项目页公开实际提交文本，并与原视频一一对应后再升级。 |
 | RN-14｜60 秒山地车续写工作流 | [u/Unable_Contribution](https://www.reddit.com/r/Seedance_AI/comments/1vu58tx/how_i_made_a_60second_mtb_video_with_seedance_25/)，2026-08-24 验证 | 原帖嵌入成片，作者称以 Seedance 2.5 把下坡山地车序列拆成两个 30 秒片段，并说明使用分镜和多模态参考。 | 未公开两段实际 prompt、分镜、参考资产、入口或参数；不能从“流程步骤”反推出实测输入，且社区自动置顶文对模型上线状态的表述与作者主张存在冲突。 | 若作者提供每段 prompt、起止帧/参考资产与输出映射，并澄清实际模型入口，再复核。 |
+| RN-15｜热带森林猕猴同步歪头短片 | [Reddit 公开帖](https://www.reddit.com/r/Seedance_AI/comments/1vymg5g/tried_a_simple_monkey_prompt_in_seedance_25_and/)，2026-08-31 验证 | 原帖嵌入成片并声称使用 Seedance 2.5；一条显示为 u/Few-Profession421 的评论给出一段 15 秒热带森林猕猴喜剧 prompt。 | 当前公开页面未可靠地把成片发布者与贴出 prompt 的评论者绑定为同一人；prompt 的 8–12 秒段在页面文本渲染中缺失。因此不能确认该文本就是该成片的完整实际输入。 | 原作者在正文/可读取评论中明确确认 prompt 归属并补全缺失时间段后，再作为 `partial` 或 `full` 案例复核。 |
 
 ## 处理规则
 
