@@ -25,8 +25,10 @@
 - [Kestrel motorcycle creator case — CR-75](./cases/creator-reported-x-2026-07-31-kestrel-motorcycle.md): RafaSimon 公开的五参考图、12 镜头、720p/30 秒暗黑奇幻摩托追逐完整 prompt（`creator-reported`）。
 - [Camcorder-tape creator case — CR-76](./cases/creator-reported-reddit-2026-08-24-camcorder-tape.md): u/Few-Profession421 公开的 30 秒早期数码摄像机拟真成片与完整 prompt（`creator-reported`）。
 - [Acting-audit creator cases — CR-77 ～ CR-78](./cases/creator-reported-2026-09-01-acting-audit-inner-state.md): FlyAIgh 公开的两条单次运行审计，分别记录不可见内心状态的替代行为与可见动作的时序漂移（`creator-reported`）。
+- [Moab ad creator case — CR-79](./cases/creator-reported-reddit-2026-09-14-moab-ad.md): Big_Maximum_92 公开的 30 秒 Moab 远景广告成片与完整分段 prompt（`creator-reported`）。
+- [Seedance comparison suite — CR-80](./cases/creator-reported-2026-09-18-magnific-comparison.md): Magnific 公开的 11 条完整 prompt、六项观测维度与 Seedance 2 / 2.5 对照成片入口（`creator-reported`）。
 
-目前共 **87 个**带可播放视频链接的案例；其中 **85 个**公开完整 prompt，**2 个**仅公开部分 prompt（CR-64、CR-68），覆盖：
+目前共 **89 个**带可播放视频链接的案例；其中 **87 个**公开完整 prompt，**2 个**仅公开部分 prompt（CR-64、CR-68），覆盖：
 
 - 30 秒叙事、一镜到底与多轮延长
 - 多图/视频/音频参考与多人群像
