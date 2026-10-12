@@ -27,8 +27,10 @@
 - [Acting-audit creator cases — CR-77 ～ CR-78](./cases/creator-reported-2026-09-01-acting-audit-inner-state.md): FlyAIgh 公开的两条单次运行审计，分别记录不可见内心状态的替代行为与可见动作的时序漂移（`creator-reported`）。
 - [Moab ad creator case — CR-79](./cases/creator-reported-reddit-2026-09-14-moab-ad.md): Big_Maximum_92 公开的 30 秒 Moab 远景广告成片与完整分段 prompt（`creator-reported`）。
 - [Seedance comparison suite — CR-80](./cases/creator-reported-2026-09-18-magnific-comparison.md): Magnific 公开的 11 条完整 prompt、六项观测维度与 Seedance 2 / 2.5 对照成片入口（`creator-reported`）。
+- [Emotional-drama creator case — CR-81](./cases/creator-reported-reddit-2026-10-11-emotional-drama.md): u/Livid_Necessary_Real 公开的雨夜餐厅情感戏、完整 prompt 与托管视频（`creator-reported`）。
+- [Calm-teacher action creator case — CR-82](./cases/creator-reported-reddit-2026-10-11-calm-teacher.md): 同一作者公开的教师对抗僵尸学生动作短片、完整时间线 prompt 与托管视频（`creator-reported`）。
 
-目前共 **89 个**带可播放视频链接的案例；其中 **87 个**公开完整 prompt，**2 个**仅公开部分 prompt（CR-64、CR-68），覆盖：
+目前共 **91 个**带可播放视频链接的案例；其中 **89 个**公开完整 prompt，**2 个**仅公开部分 prompt（CR-64、CR-68），覆盖：
 
 - 30 秒叙事、一镜到底与多轮延长
 - 多图/视频/音频参考与多人群像
