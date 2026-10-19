@@ -29,8 +29,9 @@
 - [Seedance comparison suite — CR-80](./cases/creator-reported-2026-09-18-magnific-comparison.md): Magnific 公开的 11 条完整 prompt、六项观测维度与 Seedance 2 / 2.5 对照成片入口（`creator-reported`）。
 - [Emotional-drama creator case — CR-81](./cases/creator-reported-reddit-2026-10-11-emotional-drama.md): u/Livid_Necessary_Real 公开的雨夜餐厅情感戏、完整 prompt 与托管视频（`creator-reported`）。
 - [Calm-teacher action creator case — CR-82](./cases/creator-reported-reddit-2026-10-11-calm-teacher.md): 同一作者公开的教师对抗僵尸学生动作短片、完整时间线 prompt 与托管视频（`creator-reported`）。
+- [Detroit helicopter car pursuit — CR-83](./cases/creator-reported-reddit-2026-10-19-car-pursuit.md): u/wayangwave 在 Akool 发布的直升机新闻视角肌肉车追逐、完整分段 prompt 与 Reddit 托管视频（`creator-reported`；尚未独立播放验证）。
 
-目前共 **91 个**带可播放视频链接的案例；其中 **89 个**公开完整 prompt，**2 个**仅公开部分 prompt（CR-64、CR-68），覆盖：
+目前共 **92 个**带公开效果视频链接的案例；其中 **90 个**公开完整 prompt，**2 个**仅公开部分 prompt（CR-64、CR-68），覆盖：
 
 - 30 秒叙事、一镜到底与多轮延长
 - 多图/视频/音频参考与多人群像
