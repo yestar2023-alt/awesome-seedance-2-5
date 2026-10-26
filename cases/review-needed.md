@@ -21,6 +21,8 @@
 | RN-15｜热带森林猕猴同步歪头短片 | [Reddit 公开帖](https://www.reddit.com/r/Seedance_AI/comments/1vymg5g/tried_a_simple_monkey_prompt_in_seedance_25_and/)，2026-08-31 验证 | 原帖嵌入成片并声称使用 Seedance 2.5；一条显示为 u/Few-Profession421 的评论给出一段 15 秒热带森林猕猴喜剧 prompt。 | 当前公开页面未可靠地把成片发布者与贴出 prompt 的评论者绑定为同一人；prompt 的 8–12 秒段在页面文本渲染中缺失。因此不能确认该文本就是该成片的完整实际输入。 | 原作者在正文/可读取评论中明确确认 prompt 归属并补全缺失时间段后，再作为 `partial` 或 `full` 案例复核。 |
 | RN-16｜七指求婚喜剧短片与后期修补 | [u/CigaretteBurnXX Reddit 原帖](https://www.reddit.com/r/aivideos/comments/1x9bkah/seedance_25_ai_short_film_one_prompt_sevenfinger/)，2026-10-19 验证 | 作者称全片先由 Seedance 2.5 单条文字 prompt 生成（480p 草稿后定稿），并披露后续截帧、Seedream 5 修手、再以首尾帧重生成插入镜头；原帖有托管视频。 | 未公开原始 prompt；无法单独复现。成片经 Seedream 5 和首尾帧插入修补，不能把最终手部效果归因于 Seedance 2.5 单次生成。 | 作者公开原始 prompt，并分开提供初始输出与修补后的结果后，再按多阶段工作流评估。 |
 | RN-17｜“8 秒课堂戏” prompt 与页面成片描述不符 | [u/Frieza Reddit 原帖](https://www.reddit.com/r/Seedance_AI/comments/1x6t7ph/an_8second_classroom_drama_made_with_seedance_25/)，2026-10-19 验证 | 原帖明确声称使用 Seedance 2.5，提供 reference-image prompt，并包含托管视频。 | Reddit 页面自动生成的成片描述为女学生在教室击败多人；原 prompt 只描述她伸手、男学生惊讶和旁观学生反应，二者存在明显不一致。页面没有提供可核对的参考图或解释改动，不能确认该 prompt 对应这条输出。 | 作者澄清实际提交 prompt、参考图与后续修改，并确认与该视频的一一对应后再复核。 |
+| RN-18｜Atlas Cloud 七种设置成本测试 | [u/Ill-Throat7937 Reddit 原帖](https://www.reddit.com/r/Seedance_AI/comments/1xahbka/seedance_25_api_pricing_what_7_real_clips/)，2026-10-26 验证 | 原帖称通过 Atlas Cloud API 用同一 prompt 做七次生成，并列出 480p/720p、音频开关、draft 和 10 秒设置的费用与耗时；页面带有多条结果的托管视频。 | 未公开实际提交的 prompt 原文，也没有公开账单/API 响应作为费用的独立凭据；因此无法完整复现或独立核对其费用结论。该条偏向成本评测，不是可复制的 prompt 案例。 | 作者公开完整 prompt 与脱敏账单/API 响应后，可作为 `not_available` prompt 状态的成本评测升级。 |
+| RN-19｜系列短剧片段，版本未确认 | [u/Jokengonzo Reddit 原帖](https://www.reddit.com/r/Seedance_AI/comments/1x9g9jc/a_small_minisode_of_my_series/)，2026-10-26 验证 | 作者发布 5–11 秒系列片段，称使用 Seedance 与 Clipchamp；帖子包含托管视频。 | 作者没有说明 Seedance 的具体版本或 prompt；评论询问是否使用 2.5，但作者只答复使用 OpenArt，未确认模型版本。 | 作者确认 Seedance 2.5 并公开 prompt、剪辑与生成步骤后再评估。 |
 
 ## 处理规则
 
@@ -33,3 +35,11 @@
 - Chris Jarou 的 [公开提示词文档](https://docs.google.com/document/d/1p2zqv0vt3fYZd73qKuFz1Nx2ClDjYihOK3Fgw1sy-0w/edit) 可访问，包含通用参考图 prompt；但没有把其中任一 prompt 与视频中的具体输出建立公开的一一对应，因此不升级为案例。
 - Raph Guilhem 的 Pletor 工作流跳转页可访问，但仅公开页面标题，未见可供核验的 prompt 或输出资产。
 - Artturi Jalli 的 Weavy 工作流页返回 Cloudflare 验证页；未绕过访问保护。
+
+## 本轮补证记录（2026-10-26 09:05 +08）
+
+- **范围**：Seedance 2.5（ByteDance Seed 官方英文发布页确认正式发布日为 2026-07-31）；检索窗口为 2026-10-19 至 2026-10-26 09:05 +08。搜索词包括 `Seedance 2.5`、`Seedance 2.5 prompt video` 与平台内同名查询。
+- **Reddit**：打开了 Atlas Cloud 七次成本测试（RN-18）和系列 minisode（RN-19）原帖。前者没有原始 prompt，后者未确认具体版本且未公开 prompt；均不升级为可复现案例。
+- **Bilibili**：agent-reach `bili-cli` 搜到打斗作品和提示词教程候选，并查看三条视频详情；返回信息未包含可核验的发布日期，作品描述也未给出实际 prompt，教程/演示未证明 prompt 与某条成片一一对应，故未入主库。
+- **X / 小红书**：twitter-cli 搜索两次返回 HTTP 404，按重试链切换 OpenCLI 查询但在本轮未返回结果；小红书搜索输出以工具宣传、价格讨论和模板类笔记为主，没有核实到具备原始 prompt 与对应成片的本周案例。
+- **官方与网页检索**：核对了 ByteDance Seed 官方发布页；网页搜索到的提示词指南与模板文章虽在本周更新，但内容是教程/可复制模板，不是原作者已实测并公开对应成片的 prompt，未作为案例收录。

@@ -12,7 +12,7 @@
 - [Fal creator cases — CR-14 ～ CR-22](./cases/creator-reported-2026-08-07-fal-more.md): 公开的因果物理、遮挡、参考分工、对话、流体和续写实测。
 - [Krea creator cases — CR-23 ～ CR-30](./cases/creator-reported-krea-prompt-gallery.md): 公开 Prompt Gallery 的 8 个可播放案例，涵盖食物、时装、城市生活、动物、运动和艺术。
 - [Independent creator case — CR-31](./cases/creator-reported-2026-08-08-teachers-tech-fisherman.md): Teacher's Tech 公开完整 prompt 的 30 秒叙事与同步音频案例。
-- [Review needed](./cases/review-needed.md): 已发现但尚缺完整 prompt 或输入/输出对应证据的创作者候选，不计入案例总数。
+- [Review needed](./cases/review-needed.md): 已发现但尚缺完整 prompt 或输入/输出对应证据的创作者候选，不计入案例总数；本轮新增 RN-18、RN-19。
 - [Showcase expanded cases — CR-32 ～ CR-48](./cases/community-reported-more.md): 17 个经视频链接核验的参考生成、视频编辑与续写案例。
 - [Showcase serialized cases — CR-49 ～ CR-55](./cases/community-reported-serialized.md): 7 个从页面原始序列化数据还原的完整 prompt，涵盖多参考广告与长提示词续写。
 - [Reddit creator cases — CR-56 ～ CR-63](./cases/creator-reported-reddit-2026-08-10.md): 八个独立创作者公开的成片帖与完整 prompt，覆盖第一人称动作、30 秒手持单镜头、双参考对话、旅行 Vlog、多房间转场、咖啡制作、日常纪实和对象持续性测试。
