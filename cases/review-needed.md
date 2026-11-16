@@ -24,6 +24,8 @@
 | RN-18｜Atlas Cloud 七种设置成本测试 | [u/Ill-Throat7937 Reddit 原帖](https://www.reddit.com/r/Seedance_AI/comments/1xahbka/seedance_25_api_pricing_what_7_real_clips/)，2026-10-26 验证 | 原帖称通过 Atlas Cloud API 用同一 prompt 做七次生成，并列出 480p/720p、音频开关、draft 和 10 秒设置的费用与耗时；页面带有多条结果的托管视频。 | 未公开实际提交的 prompt 原文，也没有公开账单/API 响应作为费用的独立凭据；因此无法完整复现或独立核对其费用结论。该条偏向成本评测，不是可复制的 prompt 案例。 | 作者公开完整 prompt 与脱敏账单/API 响应后，可作为 `not_available` prompt 状态的成本评测升级。 |
 | RN-19｜系列短剧片段，版本未确认 | [u/Jokengonzo Reddit 原帖](https://www.reddit.com/r/Seedance_AI/comments/1x9g9jc/a_small_minisode_of_my_series/)，2026-10-26 验证 | 作者发布 5–11 秒系列片段，称使用 Seedance 与 Clipchamp；帖子包含托管视频。 | 作者没有说明 Seedance 的具体版本或 prompt；评论询问是否使用 2.5，但作者只答复使用 OpenArt，未确认模型版本。 | 作者确认 Seedance 2.5 并公开 prompt、剪辑与生成步骤后再评估。 |
 | RN-20｜OmniaKey 六条 Seedance 2.5 prompt | [Kiki（OmniaKey COO）原文](https://omniakey.com/blog/seedance-2-5-prompt-guide)，2026-11-02 验证 | 文章标注 2026-10-26 首发，公开六条完整 prompt、API 复现说明和 exact model ID `dreamina-seedance-2-5-260628`；作者称使用 720P、5 秒、音频开启，包含五条 T2V 与一条 I2V（Nano Banana 2.1 参考图）。按来源与证据类型属于 `creator-reported` 候选，prompt 状态为 `full`。 | 页面展示的是静帧/帧网格，没有找到可直接播放或链接的生成视频。即使 prompt 与模型 ID 可核对，也无法确认动态成片，更不能满足主库必须提供可访问效果视频的标准。 | 作者公开稳定、可播放的对应成片链接后，再核对六条 prompt 与输出映射；不能以帧图替代视频。 |
+| RN-21｜八次受控 prompt 测试 | [u/Fun_Walk_4965 Reddit 原帖](https://www.reddit.com/r/Seedance_AI/comments/1xu1tpt/seedance_25_prompt_guide_from_8_controlled_tests/)，2026-11-12 发布、2026-11-16 验证 | 作者称在 Atlas Cloud 对 Seedance 2.5 做 8 次文生视频测试，并公开了测试设置与结果摘要；帖子可访问。 | 作者称八条 prompt 在评论中，但当前可访问页面未呈现这些评论；本次只看到帖子预览，未能确认对应可播放的输出视频或逐条 prompt，因此 prompt 状态为 `not_available`。 | 等原作者公开可访问的 prompt 评论及对应视频链接，再核验每条输入与输出。 |
+| RN-22｜BytePlus Seedance 2.5 系列 prompt 指南 | [BytePlus ModelArk 文档](https://ai.byteplus.com/ark/region:ap-southeast-1/docs/seedance-2-5-prompt-guide)，2026-11-15 更新、2026-11-16 验证 | 官方文档公开完整提示词示例，并说明页面展示的视听素材由 Seedance/Seedream 模型生成；文档明确覆盖 Seedance 2.5 与 Seedance 2.5 Flash。prompt 状态为 `full`，来源类型为官方文档。 | 页面示例未逐项绑定到确切版本（2.5 或 2.5 Flash）或模型 ID，不能据此确认某个具体输出由目标版本生成；不满足主库的 exact model/version 标准。 | 等文档或官方页面为具体 prompt/输出明确标注模型版本或模型 ID 后再评估。 |
 
 ## 处理规则
 
@@ -54,3 +56,14 @@
 - **X / agent-reach**：`twitter-cli` 两次查询均返回 HTTP 404；OpenCLI 回退查询持续无输出后终止，故本轮无法验证 X 上的新候选。
 - **小红书 / agent-reach**：OpenCLI 搜索持续无输出后终止，本轮没有取得可复核结果。
 - **官方与网页检索**：核对 ByteDance Seed 官方发布页及本周搜索结果。检索到的教程/提示词模板不能证明是原作者实测输入，未当作案例。没有新增符合主库标准的案例；主库总数保持 92，新增 1 条待复核候选 RN-20。
+
+## 本轮补证记录（2026-11-16 09:01 +08）
+
+- **范围**：目标版本为 Seedance 2.5；ByteDance Seed 官方发布资料确认正式发布于 2026-07-31。检索窗口为 2026-11-09 09:01 至 2026-11-16 09:01 +08。使用 Agent Reach v1.6.1 与网页检索；候选须能核实原始来源、精确版本主张、提示词和对应效果视频。
+- **Reddit**：通过公开网页检索定位本周候选，并打开原帖。u/Few-Profession421 的纸飞机六镜头对照（CR-84）含可播放的 32 秒视频、Seedance 2.5 声明、参考板用途与部分实际工作流输入，收录为 `creator-reported` / `partial`。另一篇八次测试帖列入 RN-21：作者所称评论区 prompt 未在当前页面显示，视频输出也未能独立核实。
+- **官方文档**：BytePlus ModelArk 的指南于 2026-11-15 更新，展示完整 prompt 和生成素材，但同时覆盖 Seedance 2.5 与 2.5 Flash，示例未绑定确切模型版本，列为 RN-22，不计入主案例。
+- **Bilibili / Agent Reach**：搜索并打开多条 Seedance 2.5 候选。相关视频结果没有可核验发布日期；其中教程/接口演示也没有将实际 prompt 与可播放成片逐条对应。字幕读取需登录，本轮不需要也未尝试绕过。
+- **Reddit / Agent Reach**：Agent Reach v1.6.1 的公开搜索可用；精确 Reddit 读取返回平台网络安全/登录限制，因此没有尝试登录或规避。原帖核验改由公开网页检索和浏览器页面完成。
+- **X / Agent Reach**：公开搜索返回 `UPSTREAM_BROKEN` / `INSUFFICIENT_CONTENT`，未重试；没有从此渠道确认本周合格案例。小红书公开检索未发现与 Seedance 2.5 prompt、视频输出一一对应的合格候选。
+- **其他网页候选**：ChatCut 于 2026-11-14 发布的指南声称有 22 条实测片段和 prompt，但当前可读取页面没有给出可直接核验的单条输出视频链接，本轮不收录。
+- **结果**：新增主案例 1 条（CR-84），新增待复核 2 条（RN-21、RN-22）；主案例总数为 93。未发现已核验的失效链接；RN-21 和 RN-22 的证据缺口如上，仍待复核。
