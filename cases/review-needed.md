@@ -67,3 +67,11 @@
 - **X / Agent Reach**：公开搜索返回 `UPSTREAM_BROKEN` / `INSUFFICIENT_CONTENT`，未重试；没有从此渠道确认本周合格案例。小红书公开检索未发现与 Seedance 2.5 prompt、视频输出一一对应的合格候选。
 - **其他网页候选**：ChatCut 于 2026-11-14 发布的指南声称有 22 条实测片段和 prompt，但当前可读取页面没有给出可直接核验的单条输出视频链接，本轮不收录。
 - **结果**：新增主案例 1 条（CR-84），新增待复核 2 条（RN-21、RN-22）；主案例总数为 93。未发现已核验的失效链接；RN-21 和 RN-22 的证据缺口如上，仍待复核。
+
+## 本轮补证记录（2026-12-21 09:05 +08）
+
+- **范围**：2026-12-14 09:05 至 2026-12-21 09:05 +08；目标为 Seedance 2.5，不将 2.6 或 Flash 单独输出计入。官方发布基线见 README 的 ByteDance Seed 来源。
+- **Reddit**：[Using AI as a Real Filmmaker](https://www.reddit.com/r/Seedance_AI/comments/1yosqqe/using_ai_as_a_real_filmmaker/) 同时提及 2.5 与 2.6，未提供逐段版本绑定或实际 prompt；不升级。原帖页面另有移除标记，无法确认视频播放。
+- **对比候选**：[三模型同提示词比较](https://www.reddit.com/r/aifilmmaking/comments/1yo0phs/same_prompt_3_models_seedance_25_vs_seedance_26/) 作者称用相同设置比较 2.5、2.6 和 Happy Wan，公开场景摘要，但当前页面未见完整提交文本或可核验的逐模型视频映射；`not_available`，待补原始输入与输出。
+- **Bilibili / Agent Reach**：[2.0 与 2.5 对比](https://www.bilibili.com/video/BV17ZUTz4Eui) 搜索及详情仅返回标题和作者，未返回发布日期或实际 prompt，无法确认本周发布及输入输出对应。
+- **结果**：本轮没有满足主库标准的新案例；以上候选暂待补证，不改动旧案例。未确认链接失效，页面移除不等同于整个链接失效。
