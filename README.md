@@ -31,8 +31,9 @@
 - [Calm-teacher action creator case — CR-82](./cases/creator-reported-reddit-2026-10-11-calm-teacher.md): 同一作者公开的教师对抗僵尸学生动作短片、完整时间线 prompt 与托管视频（`creator-reported`）。
 - [Detroit helicopter car pursuit — CR-83](./cases/creator-reported-reddit-2026-10-19-car-pursuit.md): u/wayangwave 在 Akool 发布的直升机新闻视角肌肉车追逐、完整分段 prompt 与 Reddit 托管视频（`creator-reported`；尚未独立播放验证）。
 - [Paper-plane shot-list creator case — CR-84](./cases/creator-reported-reddit-2026-11-11-paper-plane-shot-list.md): u/Few-Profession421 对比单句与六镜头拆解工作流，公开部分 prompt、参考板用途与可播放成片（`creator-reported`）。
+- [Painting transition comparison — CR-85](./cases/creator-reported-loopling-2026-12-25-painting-transition.md): Loopling 发布 Seedance 2.5/2.6 同 prompt 对照，公开 2.5 成片、设置和可观察的转场偏差（`creator-reported`；prompt 为 `reconstructed`）。
 
-目前共 **93 个**带公开效果视频链接的案例；其中 **90 个**公开完整 prompt，**3 个**仅公开部分 prompt（CR-64、CR-68、CR-84），覆盖：
+目前共 **94 个**带公开效果视频链接的案例；其中 **90 个**公开完整 prompt，**3 个**仅公开部分 prompt（CR-64、CR-68、CR-84），**1 个**标记为重构 prompt（CR-85），覆盖：
 
 - 30 秒叙事、一镜到底与多轮延长
 - 多图/视频/音频参考与多人群像

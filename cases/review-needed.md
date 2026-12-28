@@ -75,3 +75,10 @@
 - **对比候选**：[三模型同提示词比较](https://www.reddit.com/r/aifilmmaking/comments/1yo0phs/same_prompt_3_models_seedance_25_vs_seedance_26/) 作者称用相同设置比较 2.5、2.6 和 Happy Wan，公开场景摘要，但当前页面未见完整提交文本或可核验的逐模型视频映射；`not_available`，待补原始输入与输出。
 - **Bilibili / Agent Reach**：[2.0 与 2.5 对比](https://www.bilibili.com/video/BV17ZUTz4Eui) 搜索及详情仅返回标题和作者，未返回发布日期或实际 prompt，无法确认本周发布及输入输出对应。
 - **结果**：本轮没有满足主库标准的新案例；以上候选暂待补证，不改动旧案例。未确认链接失效，页面移除不等同于整个链接失效。
+
+## 本轮补证记录（2026-12-28 09:00 +08）
+
+- **范围**：2026-12-21 09:00 至 2026-12-28 09:00 +08；目标为 ByteDance Seedance 2.5，排除 2.5 Flash 和 2.6 的独立输出。
+- **Loopling**：[Seedance prompt guide](https://loopling.ai/developers/guides/seedance-prompt-guide) 于 2026-12-25 发布，给出同 prompt 的 Seedance 2.5 与 2.6 具体输出链接、10 秒/16:9/音频开启/单次生成等设置，并描述 2.5 的画中画转场和船只连续性偏差；收录为 CR-85。页面可见完整 prompt，但仓库仅保留明确标记为 `reconstructed` 的摘要，不把摘要冒充原文。
+- **其他候选**：搜索到的提示指南主要复述官方模板，未发现另一条同时绑定具体 2.5 输出和实际 prompt 的新候选；混合提及 2.5/2.6 但无版本级输出映射的帖子未入主库。
+- **结果**：新增主案例 1 条（CR-85），新增待复核候选 0 条；未确认失效链接。
